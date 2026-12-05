@@ -22,7 +22,8 @@ A React + Vite frontend showcase project for a college library management system
 
 ## Running Locally
 
-```bash
+```bash 
+cd /home/sujal/Documents/library-management-app
 npm install
 npm run dev
 ```
