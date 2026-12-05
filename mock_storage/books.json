@@ -1,0 +1,187 @@
+[
+  {
+    "id": "BK-1010",
+    "title": "The Merchant Venice",
+    "author": "William Shakespeare",
+    "category": "Literature",
+    "quantity": 4,
+    "totalQuantity": 4,
+    "isbn": "ISBN-4698",
+    "publishedYear": 1864,
+    "shelfLocation": "Wing A · Bay 01",
+    "coverTheme": "emerald",
+    "description": "classic literature by shakespeare",
+    "borrowers": []
+  },
+  {
+    "id": "BK-1001",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "category": "Computer Science",
+    "isbn": "978-0262046305",
+    "publishedYear": 2022,
+    "shelfLocation": "Wing A · Bay 04",
+    "description": "Comprehensive textbook covering data structures, graph algorithms, dynamic programming, and asymptotic analysis for foundational computer science.",
+    "coverTheme": "navy",
+    "quantity": 5,
+    "totalQuantity": 6,
+    "borrowers": [
+      {
+        "userId": "STU-1002",
+        "userName": "Ananya Deshmukh",
+        "userEmail": "ananya@wit.com",
+        "quantity": 1,
+        "borrowedAt": "2026-12-02T11:20:00.000Z",
+        "dueDate": "2026-12-16T11:20:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "BK-1002",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Computer Science",
+    "isbn": "978-0132350884",
+    "publishedYear": 2008,
+    "shelfLocation": "Wing A · Bay 07",
+    "description": "A handbook of agile software craftsmanship focusing on naming, modular functions, clean error handling, and maintainable architecture.",
+    "coverTheme": "emerald",
+    "quantity": 5,
+    "totalQuantity": 5,
+    "borrowers": []
+  },
+  {
+    "id": "BK-1003",
+    "title": "Calculus: Early Transcendentals",
+    "author": "James Stewart",
+    "category": "Mathematics",
+    "isbn": "978-1285741550",
+    "publishedYear": 2015,
+    "shelfLocation": "Wing B · Bay 02",
+    "description": "Core first-year engineering calculus text covering limits, derivatives, multivariable integration, and vector calculus with visual proofs.",
+    "coverTheme": "terracotta",
+    "quantity": 3,
+    "totalQuantity": 4,
+    "borrowers": [
+      {
+        "userId": "STU-1003",
+        "userName": "Rohan Kulkarni",
+        "userEmail": "rohan@wit.com",
+        "quantity": 1,
+        "borrowedAt": "2026-12-03T15:10:00.000Z",
+        "dueDate": "2026-12-17T15:10:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "BK-1004",
+    "title": "The Feynman Lectures on Physics",
+    "author": "Richard P. Feynman",
+    "category": "Physics",
+    "isbn": "978-0465023820",
+    "publishedYear": 2011,
+    "shelfLocation": "Wing C · Bay 01",
+    "description": "Iconic lectures illuminating mechanics, electromagnetism, and quantum physics with intuitive physical reasoning.",
+    "coverTheme": "amber",
+    "quantity": 3,
+    "totalQuantity": 3,
+    "borrowers": []
+  },
+  {
+    "id": "BK-1005",
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "category": "Design & UX",
+    "quantity": 4,
+    "totalQuantity": 4,
+    "isbn": "978-0465050659",
+    "publishedYear": 2013,
+    "shelfLocation": "Wing D · Bay 05",
+    "coverTheme": "plum",
+    "description": "Foundational exploration of affordances, signifiers, conceptual models, and human-centered product design, etc.",
+    "borrowers": []
+  },
+  {
+    "id": "BK-1006",
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "category": "Computer Science",
+    "isbn": "978-1593279509",
+    "publishedYear": 2024,
+    "shelfLocation": "Wing A · Bay 11",
+    "description": "Modern introduction to JavaScript programming, asynchronous workflows, DOM architecture, and Node.js applications.",
+    "coverTheme": "slate",
+    "quantity": 6,
+    "totalQuantity": 6,
+    "borrowers": []
+  },
+  {
+    "id": "BK-1007",
+    "title": "Linear Algebra Done Right",
+    "author": "Sheldon Axler",
+    "category": "Mathematics",
+    "isbn": "978-3031410253",
+    "publishedYear": 2024,
+    "shelfLocation": "Wing B · Bay 06",
+    "description": "A clean conceptual approach to vector spaces, linear maps, eigenvalues, and inner product spaces.",
+    "coverTheme": "navy",
+    "quantity": 1,
+    "totalQuantity": 2,
+    "borrowers": [
+      {
+        "userId": "STU-1001",
+        "userName": "Sujal",
+        "userEmail": "sujal123@wit.com",
+        "quantity": 1,
+        "borrowedAt": "2026-12-05T17:43:15.899Z",
+        "dueDate": "2026-12-19T17:43:15.899Z"
+      }
+    ]
+  },
+  {
+    "id": "BK-1008",
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Literature",
+    "isbn": "978-0451524935",
+    "publishedYear": 1949,
+    "shelfLocation": "Wing E · Bay 03",
+    "description": "Classic dystopian novel examining surveillance, language, memory, and individual autonomy.",
+    "coverTheme": "terracotta",
+    "quantity": 1,
+    "totalQuantity": 2,
+    "borrowers": [
+      {
+        "userId": "STU-1002",
+        "userName": "Ananya Deshmukh",
+        "userEmail": "ananya@wit.com",
+        "quantity": 1,
+        "borrowedAt": "2026-12-04T09:40:00.000Z",
+        "dueDate": "2026-12-18T09:40:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "BK-1009",
+    "title": "Digital Logic and Computer Design",
+    "author": "M. Morris Mano",
+    "category": "Engineering",
+    "isbn": "978-0132145107",
+    "publishedYear": 2016,
+    "shelfLocation": "Wing C · Bay 09",
+    "description": "Essential undergraduate guide to Boolean algebra, combinational circuits, flip-flops, and processor fundamentals.",
+    "coverTheme": "emerald",
+    "quantity": 0,
+    "totalQuantity": 1,
+    "borrowers": [
+      {
+        "userId": "STU-1003",
+        "userName": "Rohan Kulkarni",
+        "userEmail": "rohan@wit.com",
+        "quantity": 1,
+        "borrowedAt": "2026-12-04T16:00:00.000Z",
+        "dueDate": "2026-12-18T16:00:00.000Z"
+      }
+    ]
+  }
+]

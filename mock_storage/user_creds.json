@@ -1,0 +1,29 @@
+[
+  {
+    "id": "STU-1001",
+    "name": "Sujal",
+    "email": "sujal123@wit.com",
+    "password": "12345",
+    "department": "Computer Science & Engineering",
+    "year": "1st Year",
+    "createdAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "STU-1002",
+    "name": "Ananya Deshmukh",
+    "email": "ananya@wit.com",
+    "password": "pass123",
+    "department": "Electronics & Telecommunication",
+    "year": "2nd Year",
+    "createdAt": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "id": "STU-1003",
+    "name": "Rohan Kulkarni",
+    "email": "rohan@wit.com",
+    "password": "pass123",
+    "department": "Information Technology",
+    "year": "1st Year",
+    "createdAt": "2026-12-03T14:15:00.000Z"
+  }
+]
